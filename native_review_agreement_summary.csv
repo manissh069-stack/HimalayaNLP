@@ -1,0 +1,10 @@
+﻿set,rater,n_graded,grade_1,grade_0.5,grade_0,total_score,pct
+easy,neha,20,18,2,0,19.0,95.0
+easy,anit,20,13,6,1,16.0,80.0
+hard,neha,30,27,3,0,28.5,95.0
+hard,anit_visible,29,24,4,1,26.0,89.7
+
+easy_pair,agree_count,n,exact_agreement_pct,cohen_kappa
+neha_vs_anit,15,20,75.0,0.35
+author_vs_neha,9,20,45.0,-0.15
+author_vs_anit,7,20,35.0,-0.17
