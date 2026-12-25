@@ -15,8 +15,7 @@ Open pilot artifact for Nepali → Maithili machine translation evaluation with 
   - Hard: **28.5/30 (95.0%)** [27 / 3 / 0; 0.5 on #5, #6, #14].
 - **Anit Kumar Mandal** (B.Tech CSE Data Science, 2nd Year, Shoolini University):
   - Easy: **16.0/20 (80.0%)** [13 / 6 / 1; 0 on #4; 0.5 on #3, #8, #12, #14, #17, #18].
-  - Hard: **26.0/29 visible (89.7%)** [24 / 4 / 1; 0.5 on #7, #14, #21, #22; 0 on #6; #5 not captured in screenshot batch].
-  - If Hard #5 = 1, full Hard score is **27.0/30 (90.0%)**.
+  - Hard: **27.0/30 (90.0%)** [25 / 4 / 1; 0.5 on #7, #14, #21, #22; 0 on #6].
 - **Agreement (Easy, n=20):**
   - Native vs Native (Neha vs Anit): **15/20 (75.0%), Cohen's κ = 0.35**.
   - Author vs Neha: **9/20 (45.0%), κ = -0.15**.
@@ -34,7 +33,7 @@ Open pilot artifact for Nepali → Maithili machine translation evaluation with 
 - `testset_hard.csv`: 30 hard Nepali sentences
 - `results_nllb_hard.csv`: NLLB hard outputs + author grades
 - `native_review_neha.csv`: Complete 50-item native review by Neha Kumari Yadav
-- `native_review_anit.csv`: Complete 49-item captured native review by Anit Kumar Mandal (Hard #5 unrecorded)
+- `native_review_anit.csv`: Complete 50-item native review by Anit Kumar Mandal
 - `native_review_agreement_summary.csv`: Scores and Cohen's κ
 - `check.py`: Rule-based error checker
 - `failures.md`: Gemma 3 4B / Qwen 2.5 qualitative transcripts
