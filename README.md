@@ -39,3 +39,8 @@ Open pilot artifact for Nepali → Maithili machine translation evaluation with 
 - `failures.md`: Gemma 3 4B / Qwen 2.5 qualitative transcripts
 
 Note: Early author grades are provisional single-reader strict scores; native grades reflect lenient/moderate comprehensibility and dialectal/register acceptability.
+
+
+## Additional Measured Metrics
+- NLLB Easy-20 chrF++: **66.36** (SacreBLEU CHRF word_order=2 against initial author-drafted references)
+- Easy-20 weighted Cohen's kappa: Neha vs Anit linear 0.30 / quad 0.23; Author vs Neha linear -0.14 / quad -0.13; Author vs Anit linear -0.19 / quad -0.21.

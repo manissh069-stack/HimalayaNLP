@@ -1,10 +1,14 @@
-﻿set,rater,n_graded,grade_1,grade_0.5,grade_0,total_score,pct
-easy,neha,20,18,2,0,19.0,95.0
-easy,anit,20,13,6,1,16.0,80.0
-hard,neha,30,27,3,0,28.5,95.0
-hard,anit,30,25,4,1,27.0,90.0
-
-easy_pair,agree_count,n,exact_agreement_pct,cohen_kappa
-neha_vs_anit,15,20,75.0,0.35
-author_vs_neha,9,20,45.0,-0.15
-author_vs_anit,7,20,35.0,-0.17
+﻿metric,value
+nllb_easy20_chrf++,66.36
+neha_vs_anit_easy_agree,15/20 (75.0%)
+neha_vs_anit_unweighted_kappa,0.35
+neha_vs_anit_linear_kappa,0.30
+neha_vs_anit_quadratic_kappa,0.23
+author_vs_neha_easy_agree,9/20 (45.0%)
+author_vs_neha_unweighted_kappa,-0.15
+author_vs_neha_linear_kappa,-0.14
+author_vs_neha_quadratic_kappa,-0.13
+author_vs_anit_easy_agree,7/20 (35.0%)
+author_vs_anit_unweighted_kappa,-0.17
+author_vs_anit_linear_kappa,-0.19
+author_vs_anit_quadratic_kappa,-0.21
